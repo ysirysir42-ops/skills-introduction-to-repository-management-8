@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @ysirysir42-ops
+/src/backend/database.py      @ysirysir42-ops
+/src/backend/routers/auth.py  @ysirysir42-ops
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @ysirysir42-ops
